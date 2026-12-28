@@ -195,3 +195,43 @@ Corporate contacts and calendar events synchronize successfully with the employe
 - Remote device management
 - Account access protection
 - Help desk documentation
+
+
+## Lab 6: MDM Device Inventory and Administration
+
+### Scenario
+An IT administrator needs to review company smartphones through a centralized MDM console.
+
+### Device Inventory
+
+| Device Information | Purpose |
+|---|---|
+| Device Name | Identifies the smartphone |
+| Platform | Identifies the operating system platform |
+| Username | Identifies the assigned employee |
+| Email Address | Identifies the user's work account |
+| IMEI | Unique mobile device identifier |
+| OS Version | Shows the installed operating system |
+| Security Settings | Displays device security configuration |
+| Network Summary | Shows network information |
+
+### IT Support Tasks
+1. Open the MDM administration console.
+2. Locate an enrolled smartphone.
+3. Review the assigned employee's information.
+4. Verify the device's IMEI.
+5. Review the operating system version.
+6. Check security settings and network information.
+7. Review device restrictions, including camera and application settings.
+8. Document any configuration issues.
+
+### Expected Outcome
+The administrator can identify enrolled devices, review assigned users, and monitor device configuration through a centralized console.
+
+### Skills Practiced
+- Device inventory management
+- MDM console administration
+- IMEI identification
+- Operating system verification
+- Security configuration review
+- IT asset management
