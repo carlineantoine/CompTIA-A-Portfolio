@@ -239,4 +239,4 @@ The administrator can identify enrolled devices, review assigned users, and moni
 
 ## Project Visuals
 
-![Mobile Device Management Workflow](Mobile%20device%20management%20workflow.png)
+![Mobile Device Management Workflow](./Mobile%20device%20management%20workflow.png)
