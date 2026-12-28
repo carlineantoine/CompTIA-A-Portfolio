@@ -23,3 +23,67 @@ Entry-Level IT Support Technician
 - Business application setup
 - Data synchronization
 - IT asset and device management
+
+
+## Lab 1: Employee Device Enrollment
+
+### Scenario
+A new employee needs access to company email, contacts, and calendars using a smartphone.
+
+### Device Enrollment Information
+
+| Item | Configuration |
+|---|---|
+| Employee | New Employee |
+| Device | Smartphone |
+| Ownership | Company-owned |
+| Management | MDM |
+| Email | Corporate Outlook |
+| Synchronization | Contacts and calendars |
+| Security | Screen lock and MFA |
+
+### IT Support Tasks
+1. Identify the employee and assigned device.
+2. Enroll the smartphone into the MDM platform.
+3. Configure corporate email.
+4. Enable contacts and calendar synchronization.
+5. Apply required security policies.
+6. Verify that the employee can access company resources.
+
+### Expected Outcome
+The employee has a properly configured smartphone with access to approved company resources while company security policies remain enforced.
+
+## Lab 2: Mobile Device Security Configuration
+
+### Scenario
+An employee uses a smartphone to access company email and business applications. The IT department must protect company information from unauthorized access.
+
+### Security Policies
+
+| Security Setting | Configuration |
+|---|---|
+| Screen Lock | Required |
+| PIN/Password | Required |
+| Multi-Factor Authentication | Enabled |
+| Camera | Restricted when required |
+| Unapproved Applications | Blocked |
+| Corporate Email | Managed by MDM |
+| Work Data | Separated from personal data |
+
+### IT Support Tasks
+1. Require a secure screen lock.
+2. Enforce multi-factor authentication.
+3. Restrict unauthorized applications.
+4. Apply camera restrictions when required by company policy.
+5. Protect corporate information.
+6. Verify that security policies are applied.
+
+### Expected Outcome
+The smartphone follows company security requirements and helps prevent unauthorized access to corporate information.
+
+### Skills Practiced
+- Mobile device security
+- Security policy enforcement
+- Application restrictions
+- Multi-factor authentication
+- Data protection
