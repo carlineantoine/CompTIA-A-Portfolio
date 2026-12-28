@@ -87,3 +87,36 @@ The smartphone follows company security requirements and helps prevent unauthori
 - Application restrictions
 - Multi-factor authentication
 - Data protection
+
+
+## Lab 3: Lost or Stolen Mobile Device
+
+### Help Desk Ticket
+
+**Ticket ID:** MDM-003  
+**Issue:** Employee reports missing company smartphone.  
+**Priority:** High  
+**Category:** Mobile Device Management  
+**Status:** In Progress
+
+### Troubleshooting and Response
+
+1. Verify the employee's identity.
+2. Confirm which smartphone is missing.
+3. Locate the device record in the MDM console.
+4. Report the incident according to company security procedures.
+5. Remotely lock the device if supported.
+6. Follow company policy for remotely wiping corporate data or the entire device.
+7. Revoke access to corporate accounts when necessary.
+8. Document all actions taken.
+
+### Expected Outcome
+Company information is protected, unauthorized access is prevented, and the incident is properly documented.
+
+### Skills Practiced
+- Incident management
+- Mobile device security
+- MDM console navigation
+- Remote device management
+- Account access protection
+- Help desk documentation
