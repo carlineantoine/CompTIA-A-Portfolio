@@ -235,3 +235,8 @@ The administrator can identify enrolled devices, review assigned users, and moni
 - Operating system verification
 - Security configuration review
 - IT asset management
+
+
+## Project Visuals
+
+![MDM Management Diagram](MDM-Management-Diagram.png)
