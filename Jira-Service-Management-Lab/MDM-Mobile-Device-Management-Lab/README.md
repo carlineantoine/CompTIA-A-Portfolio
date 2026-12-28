@@ -116,6 +116,46 @@ Company information is protected, unauthorized access is prevented, and the inci
 ### Skills Practiced
 - Incident management
 - Mobile device security
+## Lab 4: Business Application Deployment
+
+### Scenario
+The IT department needs to configure approved business applications on employee smartphones.
+
+### Application Configuration
+
+| Application | Purpose |
+|---|---|
+| Microsoft Outlook | Corporate email |
+| Cloud Storage | Access company files |
+| Business Calendar | Work scheduling |
+| Contacts | Employee contact information |
+
+### IT Support Tasks
+1. Identify approved business applications.
+2. Configure application deployment through the MDM console.
+3. Push approved applications to enrolled devices.
+4. Configure employee credentials and authentication.
+5. Verify that applications are installed and accessible.
+6. Restrict unauthorized applications when required.
+
+### Troubleshooting Examples
+
+| Issue | IT Support Response |
+|---|---|
+| Outlook won't connect | Verify credentials and email configuration. |
+| App won't install | Check device enrollment and app deployment settings. |
+| Cloud files unavailable | Verify authentication and synchronization settings. |
+| Unauthorized app detected | Review and enforce application restrictions. |
+
+### Expected Outcome
+Employees can access approved business applications while company application policies are enforced.
+
+### Skills Practiced
+- Application deployment
+- Mobile device configuration
+- Authentication troubleshooting
+- Application restrictions
+- End-user technical support
 - MDM console navigation
 - Remote device management
 - Account access protection
