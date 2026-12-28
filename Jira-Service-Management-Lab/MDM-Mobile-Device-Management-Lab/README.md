@@ -156,6 +156,41 @@ Employees can access approved business applications while company application po
 - Authentication troubleshooting
 - Application restrictions
 - End-user technical support
+
+## Lab 5: Data Synchronization and Troubleshooting
+
+### Scenario
+An employee reports that corporate contacts and calendar events are not synchronizing correctly on their smartphone.
+
+### Synchronization Configuration
+
+| Setting | Configuration |
+|---|---|
+| Email | Corporate email |
+| Contacts | Synchronization enabled |
+| Calendar | Synchronization enabled |
+| Connection | Wi-Fi or cellular |
+| Sync Schedule | Scheduled synchronization |
+| Data Usage | Cellular download limits configured |
+
+### Troubleshooting Steps
+1. Verify the employee's internet connection.
+2. Confirm that the device is enrolled in MDM.
+3. Check the business application credentials.
+4. Verify contacts and calendar synchronization settings.
+5. Review the synchronization schedule.
+6. Check whether cellular data restrictions are preventing synchronization.
+7. Test synchronization again.
+
+### Expected Outcome
+Corporate contacts and calendar events synchronize successfully with the employee's smartphone.
+
+### Skills Practiced
+- Data synchronization
+- Wi-Fi and cellular connectivity
+- Application troubleshooting
+- Network troubleshooting
+- Mobile device configuration
 - MDM console navigation
 - Remote device management
 - Account access protection
