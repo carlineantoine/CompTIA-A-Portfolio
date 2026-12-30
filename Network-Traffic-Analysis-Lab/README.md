@@ -1,5 +1,5 @@
 # Network Traffic Analysis Lab
-![Network Traffic Analysis Diagram](./Network-Traffic-Analysis-Diagram.png)
+![Network Traffic Analysis Diagram](Network-Traffic-Analysis-Diagram.png)
 
 ## Project Overview
 This lab demonstrates foundational networking concepts covered in CompTIA A+ studies. It focuses on understanding network traffic, IP addresses, packet structure, TCP, UDP, and port numbers.
