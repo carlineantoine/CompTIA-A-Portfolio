@@ -1,6 +1,11 @@
 # Network Ports and Protocols Troubleshooting Lab
 
 ## Project Overview
+
+## Project Infographic
+
+![Network Ports Troubleshooting Lab Infographic](./Network%20Ports%20Troubleshooting%20Lab%20Infographic.png)
+
 This beginner-level project demonstrates an understanding of common network protocols, their port numbers, and their roles in everyday IT support.
 
 The project is based on CompTIA A+ Network Ports and Protocols study.
